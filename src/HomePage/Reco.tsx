@@ -13,10 +13,10 @@ const recos = [
         body: "Rutuja was a responsive and effective team player, helping with conducting interviews to improve mobile app privacy labels through improving definitions of jargon. This work included developing interview scripts and speaking with users directly to understand how users reason about privacy terminology used in visual formats like privacy labels."
     },
     {
-        name: "Vance MacEwan",
+        name: "Vance MacEwen",
         initials: "VM",
         role: "Design Lead, Privoce",
-        body: "Rutuja was a responsive and effective team player, helping with conducting interviews to improve mobile app privacy labels through improving definitions of jargon. This work included developing interview scripts and speaking with users directly to understand how users reason about privacy terminology used in visual formats like privacy labels."
+        body: "There was no prior research on the product, so Rutuja built the plan from scratch, from recruiting users to coming up with great recommendations. Her insights led directly to shifting our target customer - a huge win."
     }
 ]
 
