@@ -4,7 +4,7 @@ const timeline = [
     {
         years: '2020-21',
         org: 'Envirofoods',
-        role: 'Business Analyst',
+        role: 'Product and Business Development Executive',
         lesson: 'Some of our best decisions there came from listening to people. For example, shopkeepers led us to switch to local-language packaging.'
     },
     {
